@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "source": "darbar_sahib",
+  "shabad_ids": [
+    "DYU"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "DYU"
+    ],
+    "line_ids": [
+      "KH0U",
+      "CRCJ",
+      "314M",
+      "Y5RX",
+      "T9GX",
+      "K5YY",
+      "AGT5",
+      "GZAF",
+      "9DBV",
+      "XTE7"
+    ],
+    "confidence": "high",
+    "score": 1,
+    "margin": 0.577,
+    "ang": 609,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}

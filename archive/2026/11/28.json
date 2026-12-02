@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-28",
+  "source": "darbar_sahib",
+  "shabad_ids": [
+    "49A"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "49A"
+    ],
+    "line_ids": [
+      "QC1J",
+      "2K32",
+      "B75S",
+      "6Y8L",
+      "ZG5K",
+      "HDPT",
+      "F06V",
+      "4NXU",
+      "KYQG",
+      "6YUA"
+    ],
+    "confidence": "high",
+    "score": 1,
+    "margin": 0.566,
+    "ang": 613,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      2,
+      3,
+      4,
+      16
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}

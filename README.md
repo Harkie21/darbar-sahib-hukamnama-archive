@@ -10,7 +10,7 @@ SGPC publishes the daily Hukamnama from Sri Guru Granth Sahib Ji as an ordinary 
 
 **No Gurbani text is published in `archive/`.** Only pointers. Clients look the shabad up in their own copy of the corpus.
 
-Coverage: from the first day the daily job publishes. There is no backfill.
+Coverage: from the first day the daily job publishes. Days are not backfilled, with one exception: 2026-11-28 was filled once by hand from SGPC's own archive (hs.sgpc.net), through the same resolver, because hukamnamasahib.com's morning page for that day carried the evening Sandhiya title and every run refused it.
 
 ## Usage
 

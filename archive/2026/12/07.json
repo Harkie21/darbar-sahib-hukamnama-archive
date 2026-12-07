@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "source": "darbar_sahib",
+  "shabad_ids": [
+    "ZKW",
+    "BUC",
+    "4QJ"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "ZKW",
+      "BUC",
+      "4QJ"
+    ],
+    "line_ids": [
+      "FKPL",
+      "6RSD",
+      "HJ3S",
+      "Z68S",
+      "WEDM",
+      "DGW8",
+      "QMA6",
+      "WY3M",
+      "MNK1",
+      "Y52Z",
+      "KQQD",
+      "ABCV",
+      "QLNB",
+      "08DT"
+    ],
+    "confidence": "high",
+    "score": 0.993,
+    "margin": 0.453,
+    "ang": 594,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      2,
+      21
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}

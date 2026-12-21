@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-21",
+  "source": "darbar_sahib",
+  "shabad_ids": [
+    "MT3"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "MT3"
+    ],
+    "line_ids": [
+      "RAM0",
+      "LTBL",
+      "Q76Y",
+      "XVSR",
+      "FAMS",
+      "KNEC"
+    ],
+    "confidence": "high",
+    "score": 1,
+    "margin": 0.529,
+    "ang": 680,
+    "ang_delta": 0,
+    "counters": [
+      1,
+      1,
+      2,
+      37
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}

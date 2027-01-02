@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "source": "darbar_sahib",
+  "shabad_ids": [
+    "C56"
+  ],
+  "sggs": {
+    "shabad_ids": [
+      "C56"
+    ],
+    "line_ids": [
+      "TQWY",
+      "K91U",
+      "J70J",
+      "85G8",
+      "W6VT",
+      "TQWY"
+    ],
+    "confidence": "medium",
+    "score": 1,
+    "margin": 0.371,
+    "ang": 766,
+    "ang_delta": 0,
+    "counters": [
+      1
+    ]
+  },
+  "dsg": null,
+  "corpus": {
+    "name": "@shabados/database",
+    "version": "4.8.7"
+  }
+}

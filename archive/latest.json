@@ -1,35 +1,28 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "darbar_sahib",
   "shabad_ids": [
-    "G8E"
+    "C56"
   ],
   "sggs": {
     "shabad_ids": [
-      "G8E"
+      "C56"
     ],
     "line_ids": [
-      "G17H",
-      "AA2C",
-      "FXKX",
-      "51GJ",
-      "UCM3",
-      "852N",
-      "S79N",
-      "30EE",
-      "5586",
-      "7CV2"
+      "TQWY",
+      "K91U",
+      "J70J",
+      "85G8",
+      "W6VT",
+      "TQWY"
     ],
-    "confidence": "high",
+    "confidence": "medium",
     "score": 1,
-    "margin": 0.487,
-    "ang": 696,
+    "margin": 0.371,
+    "ang": 766,
     "ang_delta": 0,
     "counters": [
-      1,
-      2,
-      3,
-      4
+      1
     ]
   },
   "dsg": null,
